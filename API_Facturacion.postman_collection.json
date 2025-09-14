@@ -1,0 +1,251 @@
+{
+	"info": {
+		"_postman_id": "18f658ff-7491-4667-9c4e-5685ac4fdb46",
+		"name": "API_Facturacion",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48423279"
+	},
+	"item": [
+		{
+			"name": "Articulos",
+			"item": [
+				{
+					"name": "GetArticulos",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://localhost:7025/api/Articulos",
+							"protocol": "https",
+							"host": [
+								"localhost"
+							],
+							"port": "7025",
+							"path": [
+								"api",
+								"Articulos"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GetArticuloID",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://localhost:7025/api/Articulos/{{ArticuloID}}",
+							"protocol": "https",
+							"host": [
+								"localhost"
+							],
+							"port": "7025",
+							"path": [
+								"api",
+								"Articulos",
+								"{{ArticuloID}}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "CrearArticulo",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"nombre\": \"Arroz\",\r\n  \"precio_unitario\": 45.1\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://localhost:7025/api/Articulos",
+							"protocol": "https",
+							"host": [
+								"localhost"
+							],
+							"port": "7025",
+							"path": [
+								"api",
+								"Articulos"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "ModificarArticulo",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "https://localhost:7025/api/Articulos",
+							"protocol": "https",
+							"host": [
+								"localhost"
+							],
+							"port": "7025",
+							"path": [
+								"api",
+								"Articulos"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "https://localhost:7025/api/Articulos/{{ArticuloID}}",
+							"protocol": "https",
+							"host": [
+								"localhost"
+							],
+							"port": "7025",
+							"path": [
+								"api",
+								"Articulos",
+								"{{ArticuloID}}"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Facturas",
+			"item": [
+				{
+					"name": "GetFacturas",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://localhost:7025/api/Facturas",
+							"protocol": "https",
+							"host": [
+								"localhost"
+							],
+							"port": "7025",
+							"path": [
+								"api",
+								"Facturas"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GetFacturasNro",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://localhost:7025/api/Facturas/{{facturaNro}}\n",
+							"protocol": "https",
+							"host": [
+								"localhost"
+							],
+							"port": "7025",
+							"path": [
+								"api",
+								"Facturas",
+								"{{facturaNro}}\n"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "CreateFactura",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"cliente\": \"Pedro\",\r\n  \"formaPago\": {\r\n    \"id\": 1\r\n  },\r\n  \"detalles\": [\r\n    {\r\n      \"idDetalle\": 110,\r\n      \"articulo\": {\r\n        \"id\": 1\r\n      },\r\n      \"cantidad\": 60,\r\n      \"precio\": 60.0\r\n    }\r\n  ]\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://localhost:7025/api/Facturas",
+							"protocol": "https",
+							"host": [
+								"localhost"
+							],
+							"port": "7025",
+							"path": [
+								"api",
+								"Facturas"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "ModificarFactura",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"nro\": 12,\r\n  \"cliente\": \"Agustin\",\r\n  \"id_forma_pago\": {\r\n    \"id\": 1\r\n  },\r\n  \"detalles\": [\r\n    {\r\n      \"idDetalle\": 98,\r\n      \"nro\": 12,\r\n      \"articulo\": {\r\n        \"id\": 1\r\n      },\r\n      \"cantidad\": 15,\r\n      \"precio\": 30\r\n    }\r\n  ]\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://localhost:7025/api/Facturas",
+							"protocol": "https",
+							"host": [
+								"localhost"
+							],
+							"port": "7025",
+							"path": [
+								"api",
+								"Facturas"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "EliminarFactura",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "https://localhost:7025/api/Facturas/{{facturaNro}}",
+							"protocol": "https",
+							"host": [
+								"localhost"
+							],
+							"port": "7025",
+							"path": [
+								"api",
+								"Facturas",
+								"{{facturaNro}}"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
