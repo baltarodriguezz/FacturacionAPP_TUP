@@ -1,0 +1,403 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{287276AC-39CD-48B6-8E27-7ED8823D5D3F}|WebApi_Facturacion\\WebApi_Facturacion.csproj|c:\\users\\laptop\\onedrive\\desktop\\utn_prog\\prog2_c2\\actividades\\facturacionapp\\webapi_facturacion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{287276AC-39CD-48B6-8E27-7ED8823D5D3F}|WebApi_Facturacion\\WebApi_Facturacion.csproj|solutionrelative:webapi_facturacion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|c:\\users\\laptop\\onedrive\\desktop\\utn_prog\\prog2_c2\\actividades\\facturacionapp\\facturacionapp\\data\\utils\\datahelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|solutionrelative:facturacionapp\\data\\utils\\datahelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|c:\\users\\laptop\\onedrive\\desktop\\utn_prog\\prog2_c2\\actividades\\facturacionapp\\facturacionapp\\data\\implementations\\facturarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|solutionrelative:facturacionapp\\data\\implementations\\facturarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{287276AC-39CD-48B6-8E27-7ED8823D5D3F}|WebApi_Facturacion\\WebApi_Facturacion.csproj|c:\\users\\laptop\\onedrive\\desktop\\utn_prog\\prog2_c2\\actividades\\facturacionapp\\webapi_facturacion\\controllers\\facturascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{287276AC-39CD-48B6-8E27-7ED8823D5D3F}|WebApi_Facturacion\\WebApi_Facturacion.csproj|solutionrelative:webapi_facturacion\\controllers\\facturascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{287276AC-39CD-48B6-8E27-7ED8823D5D3F}|WebApi_Facturacion\\WebApi_Facturacion.csproj|c:\\users\\laptop\\onedrive\\desktop\\utn_prog\\prog2_c2\\actividades\\facturacionapp\\webapi_facturacion\\controllers\\articuloscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{287276AC-39CD-48B6-8E27-7ED8823D5D3F}|WebApi_Facturacion\\WebApi_Facturacion.csproj|solutionrelative:webapi_facturacion\\controllers\\articuloscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|c:\\users\\laptop\\onedrive\\desktop\\utn_prog\\prog2_c2\\actividades\\facturacionapp\\facturacionapp\\services\\facturamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|solutionrelative:facturacionapp\\services\\facturamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|c:\\users\\laptop\\onedrive\\desktop\\utn_prog\\prog2_c2\\actividades\\facturacionapp\\facturacionapp\\services\\articulomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|solutionrelative:facturacionapp\\services\\articulomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|c:\\users\\laptop\\onedrive\\desktop\\utn_prog\\prog2_c2\\actividades\\facturacionapp\\facturacionapp\\data\\implementations\\articulorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|solutionrelative:facturacionapp\\data\\implementations\\articulorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|c:\\users\\laptop\\onedrive\\desktop\\utn_prog\\prog2_c2\\actividades\\facturacionapp\\facturacionapp\\data\\utils\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|solutionrelative:facturacionapp\\data\\utils\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|c:\\users\\laptop\\onedrive\\desktop\\utn_prog\\prog2_c2\\actividades\\facturacionapp\\facturacionapp\\fachadas\\facturacionapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|solutionrelative:facturacionapp\\fachadas\\facturacionapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|c:\\users\\laptop\\onedrive\\desktop\\utn_prog\\prog2_c2\\actividades\\facturacionapp\\facturacionapp\\data\\interfaces\\ifacturarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|solutionrelative:facturacionapp\\data\\interfaces\\ifacturarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|c:\\users\\laptop\\onedrive\\desktop\\utn_prog\\prog2_c2\\actividades\\facturacionapp\\facturacionapp\\fachadas\\ifacturacionapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|solutionrelative:facturacionapp\\fachadas\\ifacturacionapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|c:\\users\\laptop\\onedrive\\desktop\\utn_prog\\prog2_c2\\actividades\\facturacionapp\\facturacionapp\\data\\interfaces\\iarticulorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|solutionrelative:facturacionapp\\data\\interfaces\\iarticulorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|c:\\users\\laptop\\onedrive\\desktop\\utn_prog\\prog2_c2\\actividades\\facturacionapp\\facturacionapp\\data\\utils\\parametersql.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|solutionrelative:facturacionapp\\data\\utils\\parametersql.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|c:\\users\\laptop\\onedrive\\desktop\\utn_prog\\prog2_c2\\actividades\\facturacionapp\\facturacionapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|solutionrelative:facturacionapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|c:\\users\\laptop\\onedrive\\desktop\\utn_prog\\prog2_c2\\actividades\\facturacionapp\\facturacionapp\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|solutionrelative:facturacionapp\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|c:\\users\\laptop\\onedrive\\desktop\\utn_prog\\prog2_c2\\actividades\\facturacionapp\\facturacionapp\\facturacionapp.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|solutionrelative:facturacionapp\\facturacionapp.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|c:\\users\\laptop\\onedrive\\desktop\\utn_prog\\prog2_c2\\actividades\\facturacionapp\\facturacionapp\\domain\\detallefactura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|solutionrelative:facturacionapp\\domain\\detallefactura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|c:\\users\\laptop\\onedrive\\desktop\\utn_prog\\prog2_c2\\actividades\\facturacionapp\\facturacionapp\\domain\\factura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|solutionrelative:facturacionapp\\domain\\factura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|c:\\users\\laptop\\onedrive\\desktop\\utn_prog\\prog2_c2\\actividades\\facturacionapp\\facturacionapp\\services\\iarticulomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|solutionrelative:facturacionapp\\services\\iarticulomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|c:\\users\\laptop\\onedrive\\desktop\\utn_prog\\prog2_c2\\actividades\\facturacionapp\\facturacionapp\\services\\ifacturamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|solutionrelative:facturacionapp\\services\\ifacturamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|c:\\users\\laptop\\onedrive\\desktop\\utn_prog\\prog2_c2\\actividades\\facturacionapp\\facturacionapp\\domain\\formapago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|solutionrelative:facturacionapp\\domain\\formapago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|c:\\users\\laptop\\onedrive\\desktop\\utn_prog\\prog2_c2\\actividades\\facturacionapp\\facturacionapp\\domain\\articulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133AB515-A7B1-484F-9B73-CB04F7629626}|FacturacionApp\\FacturacionApp.csproj|solutionrelative:facturacionapp\\domain\\articulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FacturaManager.cs",
+              "DocumentMoniker": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Services\\FacturaManager.cs",
+              "RelativeDocumentMoniker": "FacturacionApp\\Services\\FacturaManager.cs",
+              "ToolTip": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Services\\FacturaManager.cs",
+              "RelativeToolTip": "FacturacionApp\\Services\\FacturaManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T18:44:32.94Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IFacturaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Data\\Interfaces\\IFacturaRepository.cs",
+              "RelativeDocumentMoniker": "FacturacionApp\\Data\\Interfaces\\IFacturaRepository.cs",
+              "ToolTip": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Data\\Interfaces\\IFacturaRepository.cs",
+              "RelativeToolTip": "FacturacionApp\\Data\\Interfaces\\IFacturaRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T14:24:58.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FacturaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Data\\Implementations\\FacturaRepository.cs",
+              "RelativeDocumentMoniker": "FacturacionApp\\Data\\Implementations\\FacturaRepository.cs",
+              "ToolTip": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Data\\Implementations\\FacturaRepository.cs",
+              "RelativeToolTip": "FacturacionApp\\Data\\Implementations\\FacturaRepository.cs",
+              "ViewState": "AgIAALwAAAAAAAAAAAAIwFEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T20:36:24.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FacturacionApi.cs",
+              "DocumentMoniker": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Fachadas\\FacturacionApi.cs",
+              "RelativeDocumentMoniker": "FacturacionApp\\Fachadas\\FacturacionApi.cs",
+              "ToolTip": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Fachadas\\FacturacionApi.cs",
+              "RelativeToolTip": "FacturacionApp\\Fachadas\\FacturacionApi.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAwwF8AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T01:32:09.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ArticulosController.cs",
+              "DocumentMoniker": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\WebApi_Facturacion\\Controllers\\ArticulosController.cs",
+              "RelativeDocumentMoniker": "WebApi_Facturacion\\Controllers\\ArticulosController.cs",
+              "ToolTip": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\WebApi_Facturacion\\Controllers\\ArticulosController.cs",
+              "RelativeToolTip": "WebApi_Facturacion\\Controllers\\ArticulosController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwEIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T23:28:11.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DataHelper.cs",
+              "DocumentMoniker": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Data\\Utils\\DataHelper.cs",
+              "RelativeDocumentMoniker": "FacturacionApp\\Data\\Utils\\DataHelper.cs",
+              "ToolTip": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Data\\Utils\\DataHelper.cs",
+              "RelativeToolTip": "FacturacionApp\\Data\\Utils\\DataHelper.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAwwFgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T14:22:21.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\WebApi_Facturacion\\Program.cs",
+              "RelativeDocumentMoniker": "WebApi_Facturacion\\Program.cs",
+              "ToolTip": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\WebApi_Facturacion\\Program.cs",
+              "RelativeToolTip": "WebApi_Facturacion\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T02:08:39.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FacturasController.cs",
+              "DocumentMoniker": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\WebApi_Facturacion\\Controllers\\FacturasController.cs",
+              "RelativeDocumentMoniker": "WebApi_Facturacion\\Controllers\\FacturasController.cs",
+              "ToolTip": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\WebApi_Facturacion\\Controllers\\FacturasController.cs",
+              "RelativeToolTip": "WebApi_Facturacion\\Controllers\\FacturasController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwBMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T00:24:43.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ArticuloRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Data\\Implementations\\ArticuloRepository.cs",
+              "RelativeDocumentMoniker": "FacturacionApp\\Data\\Implementations\\ArticuloRepository.cs",
+              "ToolTip": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Data\\Implementations\\ArticuloRepository.cs",
+              "RelativeToolTip": "FacturacionApp\\Data\\Implementations\\ArticuloRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T14:24:41.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ArticuloManager.cs",
+              "DocumentMoniker": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Services\\ArticuloManager.cs",
+              "RelativeDocumentMoniker": "FacturacionApp\\Services\\ArticuloManager.cs",
+              "ToolTip": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Services\\ArticuloManager.cs",
+              "RelativeToolTip": "FacturacionApp\\Services\\ArticuloManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T15:48:46.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Data\\Utils\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "FacturacionApp\\Data\\Utils\\UnitOfWork.cs",
+              "ToolTip": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Data\\Utils\\UnitOfWork.cs",
+              "RelativeToolTip": "FacturacionApp\\Data\\Utils\\UnitOfWork.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwBkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T20:04:46.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IFacturacionApi.cs",
+              "DocumentMoniker": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Fachadas\\IFacturacionApi.cs",
+              "RelativeDocumentMoniker": "FacturacionApp\\Fachadas\\IFacturacionApi.cs",
+              "ToolTip": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Fachadas\\IFacturacionApi.cs",
+              "RelativeToolTip": "FacturacionApp\\Fachadas\\IFacturacionApi.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T00:43:43.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IArticuloRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Data\\Interfaces\\IArticuloRepository.cs",
+              "RelativeDocumentMoniker": "FacturacionApp\\Data\\Interfaces\\IArticuloRepository.cs",
+              "ToolTip": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Data\\Interfaces\\IArticuloRepository.cs",
+              "RelativeToolTip": "FacturacionApp\\Data\\Interfaces\\IArticuloRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T14:24:23.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ParameterSQL.cs",
+              "DocumentMoniker": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Data\\Utils\\ParameterSQL.cs",
+              "RelativeDocumentMoniker": "FacturacionApp\\Data\\Utils\\ParameterSQL.cs",
+              "ToolTip": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Data\\Utils\\ParameterSQL.cs",
+              "RelativeToolTip": "FacturacionApp\\Data\\Utils\\ParameterSQL.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAuwBUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T14:22:40.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Program.cs",
+              "RelativeDocumentMoniker": "FacturacionApp\\Program.cs",
+              "ToolTip": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Program.cs",
+              "RelativeToolTip": "FacturacionApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T14:21:10.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Resources.resx",
+              "DocumentMoniker": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Properties\\Resources.resx",
+              "RelativeDocumentMoniker": "FacturacionApp\\Properties\\Resources.resx",
+              "ToolTip": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Properties\\Resources.resx",
+              "RelativeToolTip": "FacturacionApp\\Properties\\Resources.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-09-10T14:48:52.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FacturacionApp",
+              "DocumentMoniker": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\FacturacionApp.csproj",
+              "RelativeDocumentMoniker": "FacturacionApp\\FacturacionApp.csproj",
+              "ToolTip": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\FacturacionApp.csproj",
+              "RelativeToolTip": "FacturacionApp\\FacturacionApp.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-10T14:48:48.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DetalleFactura.cs",
+              "DocumentMoniker": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Domain\\DetalleFactura.cs",
+              "RelativeDocumentMoniker": "FacturacionApp\\Domain\\DetalleFactura.cs",
+              "ToolTip": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Domain\\DetalleFactura.cs",
+              "RelativeToolTip": "FacturacionApp\\Domain\\DetalleFactura.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T14:30:38.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Factura.cs",
+              "DocumentMoniker": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Domain\\Factura.cs",
+              "RelativeDocumentMoniker": "FacturacionApp\\Domain\\Factura.cs",
+              "ToolTip": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Domain\\Factura.cs",
+              "RelativeToolTip": "FacturacionApp\\Domain\\Factura.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA6wDAAAACAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T14:25:57.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IArticuloManager.cs",
+              "DocumentMoniker": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Services\\IArticuloManager.cs",
+              "RelativeDocumentMoniker": "FacturacionApp\\Services\\IArticuloManager.cs",
+              "ToolTip": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Services\\IArticuloManager.cs",
+              "RelativeToolTip": "FacturacionApp\\Services\\IArticuloManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T15:52:42.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IFacturaManager.cs",
+              "DocumentMoniker": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Services\\IFacturaManager.cs",
+              "RelativeDocumentMoniker": "FacturacionApp\\Services\\IFacturaManager.cs",
+              "ToolTip": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Services\\IFacturaManager.cs",
+              "RelativeToolTip": "FacturacionApp\\Services\\IFacturaManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T18:43:55.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FormaPago.cs",
+              "DocumentMoniker": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Domain\\FormaPago.cs",
+              "RelativeDocumentMoniker": "FacturacionApp\\Domain\\FormaPago.cs",
+              "ToolTip": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Domain\\FormaPago.cs",
+              "RelativeToolTip": "FacturacionApp\\Domain\\FormaPago.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T14:28:59.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Articulo.cs",
+              "DocumentMoniker": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Domain\\Articulo.cs",
+              "RelativeDocumentMoniker": "FacturacionApp\\Domain\\Articulo.cs",
+              "ToolTip": "C:\\Users\\LAPTOP\\OneDrive\\Desktop\\UTN_PROG\\PROG2_C2\\ACTIVIDADES\\FacturacionApp\\FacturacionApp\\Domain\\Articulo.cs",
+              "RelativeToolTip": "FacturacionApp\\Domain\\Articulo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T14:29:47.995Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
