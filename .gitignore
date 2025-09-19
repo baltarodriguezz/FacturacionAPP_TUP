@@ -1,0 +1,16 @@
+# Archivos temporales de Visual Studio
+.vs/
+*.user
+*.suo
+
+# Binarios y compilados
+bin/
+obj/
+Debug/
+Release/
+
+# Archivos de migración temporales
+*.dbmdl
+
+# Otros
+*.log

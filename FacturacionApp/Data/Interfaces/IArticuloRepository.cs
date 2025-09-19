@@ -1,4 +1,4 @@
-﻿using FacturacionApp.Domain;
+﻿using FacturacionApp.Models;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -11,13 +11,13 @@ namespace FacturacionApp.Data.Interfaces
     {
         List<Articulo> GetAll();
 
-        bool Delete(int id); 
+        void Delete(int id); 
 
-        Articulo GetArticulo(int id);
+        Articulo? GetArticulo(int id);
 
-        bool Create(Articulo articulo);
+        void Create(Articulo articulo);
 
-        bool Update(Articulo articulo);
+        void Update(Articulo articulo);
 
     }
 }

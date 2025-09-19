@@ -1,9 +1,9 @@
 ﻿using FacturacionApp.Data.Implementations;
-using FacturacionApp.Data.Utils;
-using FacturacionApp.Domain;
-using FacturacionApp.Fachadas;
-using FacturacionApp.Services;
+using FacturacionApp.Data.Interfaces;
+using FacturacionApp.Models;
+using FacturacionApp.Services.Interfaces;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.IdentityModel.Tokens;
 
 namespace WebApi_Facturacion.Controllers
 {
@@ -11,69 +11,127 @@ namespace WebApi_Facturacion.Controllers
     [ApiController]
     public class FacturasController : ControllerBase
     {
-        [HttpGet]
-        public IActionResult GetFacturas()
+        private readonly IFacturaManager _facturaManager;
+
+        public FacturasController(IFacturaManager repo)
         {
-            var api = new FacturacionApi(new ArticuloManager(new ArticuloRepository()),
-                                         new FacturaManager(new FacturaRepository()));
-
-            var lst = api.GetAllFacturas();
-            return Ok(lst);
-        }
-
-
-        [HttpPost]
-        public IActionResult PostFactura([FromBody] Factura factura)
-        {
-            var api = new FacturacionApi(); 
-
-            if (api.Create(factura))
-                return Ok("Factura creada");
-
-            return StatusCode(500, "Error al crear factura");
+            _facturaManager = repo;
         }
 
         [HttpGet("{nro}")]
-        public IActionResult GetFactura(int nro)
+        public async Task<IActionResult> Get(int nro)
         {
-            var api = new FacturacionApi(new ArticuloManager(new ArticuloRepository()),
-                                         new FacturaManager(new FacturaRepository()));
-
-            var lst = api.GetFactura(nro);
-            return Ok(lst);
-        }
-
-        [HttpPut]
-        public IActionResult UpdateFactura(Factura factura)
-        {
-            var api = new FacturacionApi(); // acá sí usa UnitOfWork
-
-            if (api.Update(factura))
+            try
             {
-                return Ok("Factura updateada");
+                var factura = await _facturaManager.ObtenerFactura(nro);
+                if (factura != null)
+                {
+                    return Ok(factura);
+                }
+                else
+                {
+                    return NotFound("No se encontro la factura");
+                }
             }
-            else
+            catch (Exception)
             {
-                return StatusCode(500, "Error al crear factura");
+                return StatusCode(500, "Ha ocurrido un error");
             }
         }
+
+        [HttpGet]
+
+        public async Task<IActionResult> Get()
+        {
+            try
+            {
+                var facturas = await _facturaManager.ObtenerTodasFacturas();
+                if (facturas != null)
+                {
+                    return Ok(facturas);
+                }
+                else
+                {
+                    return NotFound("No se encontraron facturas");
+                }
+
+            }
+            catch (Exception)
+            {
+                return StatusCode(500, "Ha ocurrido un error");
+            }
+        }
+
+        [HttpPost]
+
+        public async Task<IActionResult> Post([FromBody] Factura factura)
+        {
+            try
+            {
+                if (IsValid(factura))
+                {
+                    await _facturaManager.CrearFactura(factura);
+                    return Ok("Factura creado correctamente");
+                }
+                else
+                {
+                    return BadRequest("Los datos no son correctos o incompletos");
+                }
+            }
+            catch
+            {
+                return StatusCode(500, "Ha ocurrido un error");
+            }
+        }
+
 
         [HttpDelete("{nro}")]
 
-        public IActionResult DeleteFactura(int nro)
+        public async Task<IActionResult> Delete(int nro)
         {
-            var api = new FacturacionApi(new ArticuloManager(new ArticuloRepository()),
-                                         new FacturaManager(new FacturaRepository()));
-
-
-            if (api.DeleteFac(nro))
+            try
             {
-                return Ok("factura eliminada");
+
+                var factura = await _facturaManager.ObtenerFactura(nro);
+                if (factura == null)
+                {
+                    return NotFound($"No se encontró la factura con número {nro}");
+                }
+
+                await _facturaManager.BorrarFactura(nro);
+
+                return Ok($"Factura {nro} eliminada correctamente");
             }
-            else
+            catch(Exception)
             {
-                return StatusCode(500, "Error al eliminar la factura");
+                return StatusCode(500, "Ha ocurrido un error");
             }
+        }
+
+        [HttpPut]
+
+        public async Task<IActionResult> Put([FromBody] Factura factura)
+        {
+            try
+            {
+                if (IsValid(factura))
+                {
+                    await _facturaManager.MOdificarFactura(factura);
+                    return Ok("Factura modificada de manera correcta");
+                }
+                else
+                {
+                    return BadRequest("Los datos no son correctos o incompletos");
+                }
+            }
+            catch
+            {
+                return StatusCode(500, "Ha ocurrido un error");
+            }
+        }
+        private bool IsValid(Factura factura)
+        {
+            return !string.IsNullOrEmpty(factura.Cliente) && factura.IdFormaPago.HasValue && factura.IdFormaPago > 0 && factura.DetallesFacturas.All(d => d.Cantidad > 0 && d.PrecioDetalle > 0);
         }
     }
 }

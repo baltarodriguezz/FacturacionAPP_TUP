@@ -1,7 +1,7 @@
 ﻿using FacturacionApp.Data.Interfaces;
-using FacturacionApp.Data.Utils;
-using FacturacionApp.Domain;
+using FacturacionApp.Models;
 using Microsoft.Data.SqlClient;
+using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
 using System.Data;
@@ -12,212 +12,64 @@ using System.Threading.Tasks;
 
 namespace FacturacionApp.Data.Implementations
 {
+    //El Repository solo maneja acceso a datos
+    //Insert, delete, update, select ... se conecta con la base de datos(operaciones crud)
     public class FacturaRepository : IFacturaRepository
     {
-        private SqlConnection _connection;
-        private SqlTransaction _transaction;
 
-        public FacturaRepository()
+        private readonly FacturacionAppContext _context;
+
+        public FacturaRepository(FacturacionAppContext contexto)
         {
+            _context = contexto;
+        }
+        public async Task<List<Factura>> GetAll()
+        {
+            return await _context.Facturas.Where(f => f.Activo == true).ToListAsync(); // traeme todas las facturas donde el ativo sea igual a true
         }
 
-        public FacturaRepository(SqlConnection connection, SqlTransaction transaction)
+        public async Task<Factura?> GetFactura(int Nro)
         {
-            this._connection = connection;
-            this._transaction = transaction;
+            return await _context.Facturas.FirstOrDefaultAsync(f => f.NroFactura == Nro && f.Activo == true); // traeme la factura donde le nro de factrura sea igual al numero por parametro y que sea act
         }
-        public bool Create(Factura factura)
+
+        public async Task<bool> Update(Factura factura)
         {
-            if (factura.Detalles == null || !factura.Detalles.Any())
-            {
-                // No se permite crear facturas sin detalles
-                return false;
-            }
-            var param = new List<ParameterSQL>()
-            {
-                new ParameterSQL("@cliente", factura.Cliente),
-                new ParameterSQL("@id_forma_pago" , factura.FormaPago.Id),
-                new ParameterSQL("@nro_factura", SqlDbType.Int, ParameterDirection.Output)
-            };
-            int filas = DataHelper.GetInstance().ExecuteNoQueryTransaction("SP_INSERTAR_FACTURA", param, _transaction, _connection);
-            if (filas == 0) 
+            var entity = await _context.Facturas
+                .Include(f => f.DetallesFacturas)  // ademas te traiga los detalles de esa factura
+                // sin el incluide , no traeria los detalles, solo la factura
+                .FirstOrDefaultAsync(f => f.NroFactura == factura.NroFactura && f.Activo == true);
+
+            if (entity == null)
                 return false;
 
-            int nrofactura = Convert.ToInt32(param.First(p => p.Nombre == "@nro_factura").Valor);
-            
-            foreach (var detail in factura.Detalles)
-            {
-                var paramD = new List<ParameterSQL>()
-                 {
-                     new ParameterSQL("@id_detalle",detail.idDetalle),
-                     new ParameterSQL("@nro_factura",nrofactura),
-                     new ParameterSQL("@id_articulo",detail.Articulo.Id),
-                     new ParameterSQL("@cantidad",detail.Cantidad),
-                     new ParameterSQL("@precio_detalle",detail.Precio)
-                 };
-                 int filas2 = DataHelper.GetInstance().ExecuteNoQueryTransaction("SP_INSERTAR_DETALLE", paramD, _transaction, _connection);
-                if (filas2 == 0)
-                    return false;
+            entity.Cliente = factura.Cliente;
+            entity.IdFormaPago = factura.IdFormaPago;
 
-            }
+            // Elimino detalles viejos
+            _context.DetallesFacturas.RemoveRange(entity.DetallesFacturas);
 
-            return true;
+            // Asigno nuevos
+            entity.DetallesFacturas = factura.DetallesFacturas;
+
+            return await _context.SaveChangesAsync() > 0;
         }
 
-        public bool Delete(int Nro)
+        public async Task<bool> Create(Factura factura)
         {
-            bool result = true;
-            var param = new List<ParameterSQL>()
-            {
-                new ParameterSQL("@nro_factura",Nro)
-            };
-            int filas = DataHelper.GetInstance().ExecuteNoQuery("SP_ELIMINAR_FACTURA", param);
-            if (filas == 0) 
-                result = false;
-
-            return result;
+            _context.Facturas.Add(factura);
+            return await _context.SaveChangesAsync() > 0;
         }
 
-        public List<Factura> GetAll()
+        public async Task<bool> Delete(int Nro)
         {
-            var facturas = new List<Factura>();
-            var dtFacturas = DataHelper.GetInstance().ExecuteSPQuery("SP_RECUPERAR_FACTURAS", null);
+            var entity = await _context.Facturas.FirstOrDefaultAsync(f => f.NroFactura == Nro && f.Activo == true);
+            if (entity == null)
+                return false;
 
-            foreach (DataRow row in dtFacturas.Rows)
-            {
-                var f = new Factura
-                {
-                    Nro = Convert.ToInt32(row["nro_factura"]),
-                    Fecha = Convert.ToDateTime(row["fecha"]),
-                    Cliente = row["cliente"].ToString(),
-                    FormaPago = new FormaPago
-                    {
-                        Id = Convert.ToInt32(row["id_forma_pago"])
-                    },
-                    Detalles = new List<DetalleFactura>()
-                };
+            entity.Activo = false;
 
-                // traer detalles de esta factura
-                var param = new List<ParameterSQL>()
-        {
-            new ParameterSQL("@nro_factura", f.Nro)
-        };
-
-                var dtDetalles = DataHelper.GetInstance().ExecuteSPQuery("SP_RECUPERAR_DETALLES", param);
-
-                foreach (DataRow drow in dtDetalles.Rows)
-                {
-                    var detalle = new DetalleFactura
-                    {
-                        idDetalle = Convert.ToInt32(drow["id_detalle"]),
-                        Cantidad = Convert.ToInt32(drow["cantidad"]),
-                        Precio = Convert.ToDouble(drow["precio_detalle"]),
-                        Articulo = new Articulo
-                        {
-                            Id = Convert.ToInt32(drow["id_articulo"]),
-                            Nombre = drow.Table.Columns.Contains("nombre_articulo") ? drow["nombre_articulo"].ToString() : string.Empty
-                        }
-                    };
-                    f.Detalles.Add(detalle);
-                }
-
-                facturas.Add(f);
-            }
-
-            return facturas;
-        }
-
-
-        public Factura GetFactura(int nro)
-        {
-            Factura factura = null;
-
-            var param = new List<ParameterSQL>()
-    {
-        new ParameterSQL("@nro_factura", nro)
-    };
-
-            // 1) Traer la factura
-            var dt = DataHelper.GetInstance().ExecuteSPQuery("SP_RECUPERAR_FACTURA_POR_NRO", param);
-
-            foreach (DataRow row in dt.Rows)
-            {
-                factura = new Factura
-                {
-                    Nro = row["nro_factura"] != DBNull.Value ? Convert.ToInt32(row["nro_factura"]) : 0,
-                    Fecha = row["fecha"] != DBNull.Value ? Convert.ToDateTime(row["fecha"]) : DateTime.MinValue,
-                    Cliente = row["cliente"] != DBNull.Value ? row["cliente"].ToString() : string.Empty,
-                    FormaPago = new FormaPago
-                    {
-                        Id = row["id_forma_pago"] != DBNull.Value ? Convert.ToInt32(row["id_forma_pago"]) : 0
-                    },
-                    Detalles = new List<DetalleFactura>()
-                };
-            }
-
-            if (factura != null)
-            {
-                // 2) Traer los detalles de esta factura
-                var paramDet = new List<ParameterSQL>()
-        {
-            new ParameterSQL("@nro_factura", factura.Nro)
-        };
-
-                var dtDetalles = DataHelper.GetInstance().ExecuteSPQuery("SP_RECUPERAR_DETALLES", paramDet);
-
-                foreach (DataRow drow in dtDetalles.Rows)
-                {
-                    var detalle = new DetalleFactura
-                    {
-                        idDetalle = Convert.ToInt32(drow["id_detalle"]),
-                        Cantidad = Convert.ToInt32(drow["cantidad"]),
-                        Precio = Convert.ToDouble(drow["precio_detalle"]),
-                        Articulo = new Articulo
-                        {
-                            Id = Convert.ToInt32(drow["id_articulo"]),
-                            Nombre = drow.Table.Columns.Contains("nombre_articulo") ? drow["nombre_articulo"].ToString() : string.Empty
-                        }
-                    };
-
-                    factura.Detalles.Add(detalle);
-                }
-            }
-
-            return factura;
-        }
-
-
-        public bool Update(Factura factura)
-        {
-            bool result = true;
-            var param = new List<ParameterSQL>()
-            {
-                new ParameterSQL("@cliente", factura.Cliente),
-                new ParameterSQL("@id_forma_pago",factura.FormaPago.Id),
-                new ParameterSQL("@nro_factura",factura.Nro)
-            };
-            var filas = DataHelper.GetInstance().ExecuteNoQueryTransaction("SP_UPDATEAR_FACTURA",param, _transaction,_connection);
-            if(filas == 0)
-                result = false;
-
-            foreach (var detail in factura.Detalles)
-            {
-                var paramD = new List<ParameterSQL>()
-                 {
-                     new ParameterSQL("@id_detalle",detail.idDetalle),
-                     new ParameterSQL("@nro_factura",factura.Nro),
-                     new ParameterSQL("@id_articulo",detail.Articulo.Id),
-                     new ParameterSQL("@cantidad",detail.Cantidad),
-                     new ParameterSQL("@precio_detalle",detail.Precio)
-                 };
-                int filas2 = DataHelper.GetInstance().ExecuteNoQueryTransaction("SP_INSERTAR_DETALLE", paramD, _transaction, _connection);
-                if (filas2 == 0)
-                    return false;
-
-            }
-
-
-            return result;
+            return await _context.SaveChangesAsync() > 0;
         }
     }
 }

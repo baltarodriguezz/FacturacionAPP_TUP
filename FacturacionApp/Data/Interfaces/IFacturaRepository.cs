@@ -1,4 +1,4 @@
-﻿using FacturacionApp.Domain;
+﻿using FacturacionApp.Models;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -9,14 +9,14 @@ namespace FacturacionApp.Data.Interfaces
 {
     public interface IFacturaRepository
     {
-        List<Factura> GetAll();
+        Task<List<Factura>> GetAll();
 
-        bool Delete(int Nro);
+        Task<bool> Delete(int Nro);
 
-        Factura GetFactura(int Nro);
+        Task<Factura?> GetFactura(int Nro);
 
-        bool Create(Factura factura);
+        Task<bool> Create(Factura factura);
 
-        bool Update(Factura factura);
+        Task<bool> Update(Factura factura);
     }
 }
